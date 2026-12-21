@@ -1,21 +1,13 @@
 # pg_fil
 
-Six sample databases for PostgreSQL, set in businesses people use today.
-
-[Pagila](https://github.com/devrimgunduz/pagila) is a DVD rental store, a
-fine schema for examples in books, tutorials and talks, but renting DVDs
-isn't a 2026 thing. pg_fil keeps the idea: realistic schemas and data that
-are fun to query, each built to show off a different part of modern
-PostgreSQL.
+Six separate sample databases for PostgreSQL, each modelling a different
+business that people use today. Each has its own schema, data and queries,
+and they share no tables or data, so you can install only the ones you want.
 
 The schemas, data generators and queries were vibe coded: written with an
 AI coding assistant, then checked by running them. Aerly's schema is taken
 unchanged from the Aerly app, which is itself vibe coded, so its design is
 entirely LLM created too.
-
-About the name: MySQL's sample database is Sakila, named after its dolphin
-(the name was suggested from SiSwati), and Pagila is Postgres + Sakila.
-*Fil* is Turkish for elephant, after Slonik, the PostgreSQL elephant.
 
 | Database | The business | What it shows off |
 |---|---|---|
@@ -142,6 +134,19 @@ environment variables:
 ```
 PGHOST=localhost PGUSER=postgres scripts/check.sh ticketing
 ```
+
+## Background
+
+[Pagila](https://github.com/devrimgunduz/pagila) is a DVD rental store, a
+fine schema for examples in books, tutorials and talks, but renting DVDs
+isn't a 2026 thing. pg_fil is not a new version of Pagila and shares no
+schema or data with it. It keeps only the idea: realistic schemas and data
+that are fun to query, each built to show off a different part of modern
+PostgreSQL.
+
+About the name: MySQL's sample database is Sakila, named after its dolphin
+(the name was suggested from SiSwati), and Pagila is Postgres + Sakila.
+*Fil* is Turkish for elephant, after Slonik, the PostgreSQL elephant.
 
 ## License
 
